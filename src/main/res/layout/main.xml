@@ -1,0 +1,133 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="top"
+		android:background="#9fbfa7"
+		>
+		
+		<TextView
+        android:text="@string/hello_world"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" 
+				android:id="@+id/mainTextView"
+				android:textColor="#1620a1"
+				android:textSize="30dp"
+				android:layout_marginTop="20dp"
+				android:layout_centerHorizontal="true"
+		/>
+		<TextView
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_below="@+id/mainTextView"
+				android:id="@+id/themessage"
+				android:text="the message: "
+				android:layout_centerHorizontal="true"
+				android:textColor="#101447"
+				android:textSize="20dp"
+				android:layout_marginTop="20dp"
+		/>
+		<EditText
+				android:layout_below="@+id/themessage"
+				android:layout_centerHorizontal="true"
+				android:textSize="16dp"
+				android:layout_marginTop="15dp"
+				android:id="@+id/messagePreview"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:hint="hello annoyed person"
+				
+		/>
+		<TextView
+				android:id="@+id/besentto"
+				android:text="will be sent to:"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_centerHorizontal="true"
+				android:layout_below="@+id/messagePreview"
+				android:textSize="20dp"
+				android:textColor="#101447"
+		/>
+		<EditText
+				android:id="@+id/number"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_toRightOf="@+id/contactSelect"
+				android:layout_below="@+id/besentto"
+				android:hint="phone number"
+				android:inputType="number"
+				android:layout_marginLeft="45dp"
+		/>
+<Spinner
+		android:id="@+id/contactSelect"
+		android:layout_marginLeft="24dp"
+		android:layout_below="@+id/besentto"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		
+		/>
+<TextView
+		android:id="@+id/timestext"
+		android:layout_below="@+id/number"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:text="this many times:"
+		android:layout_centerHorizontal="true"
+		android:textSize="20dp"
+		android:textColor="#101447"
+		
+		/>
+<EditText
+		android:id="@+id/times"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_centerHorizontal="true"
+		android:layout_below="@+id/timestext"
+		android:hint="2"
+		android:inputType="number"
+		
+		/>
+<TextView
+		android:text="at this many second intervals:"
+		android:id="@+id/intervalstext"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_below="@+id/times"
+		android:layout_marginLeft="10dp"
+		android:textSize="20dp"
+		android:textColor="#101447"
+		android:layout_marginTop="10dp"
+		/>
+<EditText
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:id="@+id/interval"
+		android:hint="60"
+		android:textColor="#101447"
+		android:layout_toRightOf="@+id/intervalstext"
+		android:layout_below="@+id/times"
+		android:layout_marginLeft="20dp"
+		android:inputType="number"
+		
+		/>
+		<Button
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:id="@+id/mainButton"
+				android:text="annoy person"
+				android:background="#4c34eb"
+				android:textColor="#62d180"
+				android:layout_centerHorizontal="true"
+				android:layout_marginTop="30dp"
+				android:layout_below="@+id/interval"
+		/>
+<TextView
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:id="@+id/millis"
+		android:layout_below="@+id/mainButton"
+		android:layout_centerHorizontal="true"
+		
+		android:layout_marginTop="70dp"
+		android:textSize="20dp"
+		/>
+</RelativeLayout>
